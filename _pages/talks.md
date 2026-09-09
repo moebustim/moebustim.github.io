@@ -3,24 +3,29 @@ layout: talks
 title: Talks
 permalink: /talks/
 math: true
-last_updated: July 2026
+last_updated: September 2026
 description: This page presents a selected list of talks I have given in recent years. Similar talks are summarized in a single entry for readability.
 
 talks:
+    - title: "Learning and certification of local time-dependent quantum dynamics and noise"
+      meta:
+        - text: "TQC 2026"
+          url: "https://tqc-conference.org/2026/"
+        - "Sherbrooke"
+        - "09.26"
+        - "|"
+        - text: "Spring 2026 HQI Synergy Day"
+          url: "https://h-oll.github.io/20260311T000000--spring-2026-hqi-synergy-day.html#ID-58e5f7a4-15aa-4a1d-99ed-0f28843a00d6"
+        - "Paris"
+        - "03.26"
+      description: "This talk addressed the fundamental task in quantum benchmarking of identifying the time-dependent generators governing a quantum evolution. Previous research has focused on time-independent systems, while rigorous protocols for learning time-varying Hamiltonians and Lindbladians remain scarce despite their widespread applications. Focusing on the latter, we introduce a scalable framework to learn the evolution of locally interacting n-qubit systems while assuming minimal control over the time-evolution itself. Our approach operates at the standard quantum limit, ensuring efficient polynomial scaling with the system dimension through an interpolation-based framework for parameters in known functional spaces. By combining Lieb-Robinson bounds, process shadows, and semidefinite programming, we estimate parameters at finite times without requiring infinitesimal control. Additionally, we extend state-of-the-art Lieb-Robinson bounds to the time-dependent, dissipative setting and explore applications in verifying adiabatic preparation and Markovian noise."
+
     - title: "Sobolev Regularization for Dissipative Bosonic Dynamics"
       meta:
         - text: "ENS QUANTIC seminar talk"
         - "Paris"
         - "05.26"
       description: "This talk identifies a broad class of bosonic dissipative evolutions that exhibit instantaneous Sobolev regularization. Motivated by stability questions in bosonic quantum computation, we show that certain Lindblad generators given by polynomial functions of creation and annihilation operators immediately drive any initial state into one with finite moments of all orders of the number operator. This yields explicit, uniform trace norm convergence rates in the bosonic cat code as well as error bounds for dissipative Bose–Hubbard models. I will also outline future directions where such Sobolev type moment propagation bounds may play a key role, including information propagation limits in open systems and the learning or verification of bosonic dissipative dynamics."
-
-    - title: "Learning and certification of local time-dependent quantum dynamics and noise"
-      meta:
-        - text: "Spring 2026 HQI Synergy Day"
-          url: "https://h-oll.github.io/20260311T000000--spring-2026-hqi-synergy-day.html#ID-58e5f7a4-15aa-4a1d-99ed-0f28843a00d6"
-        - "Paris"
-        - "03.26"
-      description: "This talk addressed the fundamental task in quantum benchmarking of identifying the time-dependent generators governing a quantum evolution. Previous research has focused on time-independent systems, while rigorous protocols for learning time-varying Hamiltonians and Lindbladians remain scarce despite their widespread applications. Focusing on the latter, we introduce a scalable framework to learn the evolution of locally interacting n-qubit systems while assuming minimal control over the time-evolution itself. Our approach operates at the standard quantum limit, ensuring efficient polynomial scaling with the system dimension through an interpolation-based framework for parameters in known functional spaces. By combining Lieb-Robinson bounds, process shadows, and semidefinite programming, we estimate parameters at finite times without requiring infinitesimal control. Additionally, we extend state-of-the-art Lieb-Robinson bounds to the time-dependent, dissipative setting and explore applications in verifying adiabatic preparation and Markovian noise."
 
     - title: "Heisenberg-limited Hamiltonian learning CV systems"
       meta:
