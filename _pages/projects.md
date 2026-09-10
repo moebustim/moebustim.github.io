@@ -8,8 +8,8 @@ last_updated: July 2026
 
 
 numerical_simulations:
-  - #url: "https://example.com/project1"
-    preview_title: "Learning time-dep. Lindbladians"
+  - url: "https://github.com/moebustim/numerics-learning-time-dependent-quantum-dynamics"
+    preview_title: "Learning Time-Dep. Dynamics"
     preview_image: "/assets/images/time-dep-learning.png"
   - url: "https://github.com/MitTimM/learning_coulomb_potentials_in_continuous_space"
     preview_title: "Learning Fermionic Potentials in Space"
