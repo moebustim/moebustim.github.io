@@ -16,3 +16,9 @@ layout: default
     {{ content }}
 </section>
 {% endif %}
+
+{% if page.last_updated %}
+<div class="last-updated">
+    Last update {{ page.last_updated }}
+</div>
+{% endif %}

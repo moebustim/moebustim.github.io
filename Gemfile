@@ -4,12 +4,13 @@ source "https://rubygems.org"
 gem "github-pages", group: :jekyll_plugins
 
 # Additional plugins
-gem "jekyll-feed"
 gem "jekyll-sitemap" 
 gem "jekyll-seo-tag"
 
-# Math rendering
-gem "kramdown-math-katex"
+# Minimum patched versions for dependencies used by the build tools.
+gem "uri", ">= 1.0.4"
+gem "rexml", ">= 3.4.2"
+gem "nokogiri", ">= 1.19.4", "< 2.0"
 
 # Required by the current Faraday stack used by GitHub Pages dependencies.
 gem "faraday-retry"

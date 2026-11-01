@@ -3,10 +3,20 @@ layout: talks
 title: Talks
 permalink: /talks/
 math: true
-last_updated: September 2026
+last_updated: November 2026
 description: This page presents a selected list of talks I have given in recent years. Similar talks are summarized in a single entry for readability.
 
 talks:
+    - title: "From Dissipative Regularization to Uniform Locality in Bosonic Quantum Systems"
+      meta:
+        - text: "Isaac Newton Institute seminar"
+          url: "https://www.newton.ac.uk/seminar/51437/"
+        - "Cambridge"
+        - "2026"
+      description: |
+        <p>Bosonic systems can contain arbitrarily many excitations, making it difficult to control how quickly information propagates without assumptions on the initial energy. In this talk, I will explain how multiphoton loss supplies this control dynamically by making number moments finite at every positive time, even when they are initially infinite.</p>
+        <p>I will show how this regularization leads to Lieb-Robinson bounds for dissipative Bose-Hubbard systems that hold uniformly over all input states. The key step is an occupation cutoff that adapts as dissipation suppresses high occupations. The resulting bounds give almost-ballistic propagation at fixed accuracy and allow local measurement outcomes to be approximated using finite neighborhoods, independently of the surrounding system size.</p>
+
     - title: "Learning and certification of local time-dependent quantum dynamics and noise"
       meta:
         - text: "TQC 2026"
@@ -27,9 +37,9 @@ talks:
         - "05.26"
       description: "This talk identifies a broad class of bosonic dissipative evolutions that exhibit instantaneous Sobolev regularization. Motivated by stability questions in bosonic quantum computation, we show that certain Lindblad generators given by polynomial functions of creation and annihilation operators immediately drive any initial state into one with finite moments of all orders of the number operator. This yields explicit, uniform trace norm convergence rates in the bosonic cat code as well as error bounds for dissipative Bose–Hubbard models. I will also outline future directions where such Sobolev type moment propagation bounds may play a key role, including information propagation limits in open systems and the learning or verification of bosonic dissipative dynamics."
 
-    - title: "Heisenberg-limited Hamiltonian learning CV systems"
+    - title: "Heisenberg-limited Hamiltonian learning continuous variable systems via engineered dissipation"
       meta:
-        - text: "QunatEra-Touqan Workshop"
+        - text: "QuantEra TouQan Workshop"
           url: "https://quantera-touqan.github.io/posts/annual-meeting-for-quantera-project-touqan-in-lyon.html#annual-meeting-for-quantera-project-touqan-in-lyon"
         - "Lyon"
         - "02.26"
@@ -47,6 +57,7 @@ talks:
           url: "https://sites.google.com/view/qmath16/home"
         - "Munich"
         - "09.25"
+      youtube_id: "uLA_JZJm0gw"
       description: "These talks addressed the fundamental task in quantum learning theory of identifying the Hamiltonian governing a quantum time evolution. Previous research has focused on discrete quantum spin systems, while comparatively little is known about continuous‑variable systems. Focusing on the latter, infinite‑dimensional Hilbert spaces and unbounded operators introduce significant technical challenges. We introduce an analytic framework to study the effects of strong dissipation in such systems, enabling a rigorous analysis of cat‑qubit stabilization via engineered dissipation. Building on this, we develop Heisenberg‑limited algorithms for learning general bosonic Hamiltonians with higher‑order terms in the creation and annihilation operators. Our approach ensures efficient scaling with both the number of modes and the precision of the reconstructed coefficients. Additionally, we derive a new adiabatic approximation for Lindbladian evolutions and explore potential experimental implementations."
 
     - title: "Dissipation-enabled bosonic Hamiltonian learning via new information-propagation bounds"
@@ -77,7 +88,7 @@ talks:
           url: "https://sites.google.com/view/beyondiid11"
         - "Tübingen"
         - "07.23"
-      description: Entropic inequalities play an important role in the establishment of the optimal transmission rates of classical and quantum information. Motivated by the key role of the constrained minimum output entropy in the study of the capacity region of bonsonic Gaussian broadcast channel, we study similar inequalities in the Fermionic case. In this paper, we prove the fermionic, multi-mode version of the Entropy Power Inequality, the Entropy Photon-Number Inequality, constrained minimum output entropy, and Young's inequality for even Gaussian input states satisfying the parity super selection rule. We also prove hypercontractivity for states satisfying the SSR given that the 2-log-Sobolev constant is known in 1-mode. Finally, we establish the generalized subadditivity of the conditional entropy, and gradient estimate of even Gaussian channels on fermionic systems.
+      description: Entropic inequalities play an important role in the establishment of the optimal transmission rates of classical and quantum information. Motivated by the key role of the constrained minimum output entropy in the study of the capacity region of bosonic Gaussian broadcast channels, we study similar inequalities in the fermionic case. In this paper, we prove the fermionic, multi-mode version of the Entropy Power Inequality, the Entropy Photon-Number Inequality, constrained minimum output entropy, and Young's inequality for even Gaussian input states satisfying the parity superselection rule. We also prove hypercontractivity for states satisfying the SSR given that the 2-log-Sobolev constant is known in 1-mode. Finally, we establish the generalized subadditivity of the conditional entropy, and gradient estimate of even Gaussian channels on fermionic systems.
 
     - title: "Optimal convergence rate in the quantum Zeno effect for open quantum systems in infinite dimensions"
       meta:
@@ -100,6 +111,6 @@ talks:
           url: "https://www.dpg-physik.de/aktivitaeten-und-programme/tagungen/fruehjahrstagungen/2022"
         - "Regensburg"
         - "02.22"
-      description: "In open quantum systems, the quantum Zeno effect consists in frequent applications of a given quantum operation, e.g. a measurement, used to restrict the time evolution (due e.g. to decoherence) to states that are invariant under the quantum operation. In an abstract setting, the Zeno sequence is an alternating concatenation of a contraction operator (quantum operation) and a $C_0$-contraction semigroup (time evolution) on a Banach space. In this paper, we prove the optimal convergence rate of order $1/n$of the Zeno sequence by proving explicit error bounds. For that, we derive a new Chernoff-type $\\sqrt{n}$-Lemma, which we believe to be of independent interest. Moreover, we generalize the convergence result for the Zeno effect in two directions: We weaken the assumptions on the generator, inducing the Zeno dynamics generated by an unbounded generator and we improve the convergence to the uniform topology. Finally, we provide a large class of examples arising from our assumptions."
+      description: "In open quantum systems, the quantum Zeno effect consists in frequent applications of a given quantum operation, e.g. a measurement, used to restrict the time evolution (due e.g. to decoherence) to states that are invariant under the quantum operation. In an abstract setting, the Zeno sequence is an alternating concatenation of a contraction operator (quantum operation) and a $C_0$-contraction semigroup (time evolution) on a Banach space. In this paper, we prove the optimal convergence rate of order $1/n$ of the Zeno sequence by proving explicit error bounds. For that, we derive a new Chernoff-type $\\sqrt{n}$-Lemma, which we believe to be of independent interest. Moreover, we generalize the convergence result for the Zeno effect in two directions: We weaken the assumptions on the generator, inducing the Zeno dynamics generated by an unbounded generator and we improve the convergence to the uniform topology. Finally, we provide a large class of examples arising from our assumptions."
 ---
 

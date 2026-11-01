@@ -2,8 +2,8 @@
 layout: cv
 title: Curriculum Vitae
 permalink: /cv/
-last_updated: July 2026
-description: This page lists my higher education, teaching experience, and employment.
+last_updated: November 2026
+description: My appointments, higher education, and teaching and supervision experience.
 
 education:
   - date: 2025
@@ -20,7 +20,7 @@ education:
       - label: Research Focus
         text: Quantum information theory and quantum many-body systems
       - label: Research Stays
-        text: Télécom Paris, DAMPT University of Cambridge, Caltech, QMATH Copenhagen, University of Houston 
+        text: Télécom Paris, DAMTP University of Cambridge, Caltech, QMATH Copenhagen, University of Houston
       - label: Extracurricular
         text: "MCQST Diversity in Leadership Program, One-to-One English Coaching, Infinite-Dimensional Quantum Markov Semigroups, Reading Group: Random Quantum Circuits, Optimal Transport on Quantum Structures, QMATH Masterclass: Entropy Inequalities in Quantum Information Science, Group Retreats: Quantum Information and Technology, Reading Group: From Classical to Quantum Cryptography, Concentration Inequalities and Matrix Computations, Machine Learning Training Camp, Analysis, Simulation, and Applications of Optimal Transport Problems, Reading Group: Physics and Mathematics of Quantum Many-Body Systems, Quantum Information Theory Seminar"
 
@@ -47,16 +47,19 @@ education:
         text: "Introduction to Numerical Linear Algebra, Functional Analysis, Nonlinear Dynamics, Lab Course: Programming with R, Experimental Physics 1–2, Introduction to Programming, Advanced Seminar Course: Introduction to Neural Networks, Introduction to Probability Theory, Mathematical Models in Continuum Mechanics, Mathematical Modeling: Case Studies, Basic Statistics, Measure and Integration, Algebra, Ordinary Differential Equations, Introduction to Nonlinear Optimization, Elementary Differential Geometry, Complex Analysis, Analysis 1–2, Linear Algebra and Discrete Structures 1–2, English – Gateway to English Master’s (C1)"
 
 employment:
-  - date: "future"
-    title: Postdoctoral Visiting Research Fellow (Programme Participant)
-    institution: Isaac Newton Institute for Mathematical Sciences --- Mathematics of Many‑Body Entanglement
-    institution_url: https://www.newton.ac.uk/event/mmb/
+  - date: "present"
+    title: Postdoctoral Visiting Research Fellow
+    institution: Isaac Newton Institute for Mathematical Sciences, University of Cambridge
+    institution_url: https://www.newton.ac.uk/
     location: United Kingdom
     details:
       - label: Period
         text: "10.2026 - 12.2026"
+      - label: Programme
+        text: "Mathematics of many-body entanglement"
+        url: https://www.newton.ac.uk/event/mmb/
       - label: Funding
-        text: "Isaac Newton Institute for Mathematical Sciences (INI)"
+        text: "Simons Foundation Fellowship"
 
   - date: "present"
     title: Research Associate (Postdoctoral Researcher)
@@ -98,8 +101,6 @@ employment:
     details:
       - label: Period
         text: "09.2017 - 10.2017"
-      - label: Responsibilities
-        text: "Tutored stochastic for computer science students (2022), co-designed and delivered Mathematical Physics Master's program precourse (2022), tutored probability theory course for mathematicians (2023), led Analysis II tutorials and repetitorial (2024)"
 
 teaching:
   - "Co-supervision (with Angela Capel) of a Master's student at the University of Cambridge (Jan 2026 - present)"

@@ -9,15 +9,16 @@ Personal content is copyrighted and requires permission to use
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'none'">
 
-  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   {% seo %}
 
   <meta name="robots" content="{% if page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}">
   <meta name="language" content="English">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261101-8">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,31 +26,20 @@ Personal content is copyrighted and requires permission to use
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/images/favicon-16x16.png' | relative_url }}">
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}">
-  <link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/images/favicon-512x512.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/images/favicon-16x16.png' | relative_url }}?v=m-locality-three-colours-20261101">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}?v=m-locality-three-colours-20261101">
+  <link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/images/favicon-512x512.png' | relative_url }}?v=m-locality-three-colours-20261101">
 
   <!-- MathJax Configuration -->
   {% if page.math %}
-  <script>
-    window.MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']],
-        processEscapes: true,
-        processEnvironments: true
-      },
-      options: {
-        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
-      }
-    };
-  </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="{{ '/assets/js/mathjax-config.js' | relative_url }}"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+    integrity="sha384-Wuix6BuhrWbjDBs24bXrjf4ZQ5aFeFWBuKkFekO2t8xFU0iNaLQfp2K6/1Nxveei" crossorigin="anonymous"></script>
   {% endif %}
 </head>
 
 <body>
-
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="layout-wrapper">
     <!-- Sidebar -->
     <aside class="sidebar" role="complementary">
@@ -57,27 +47,21 @@ Personal content is copyrighted and requires permission to use
         <!-- Profile Section -->
         <div class="profile">
           <div class="profile-image">
-            <img src="{{ '/assets/images/profile.jpg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ site.title }} profile picture"
-              loading="lazy">
+            {% capture profile_alt %}{{ site.title }} profile picture{% endcapture %}
+            {% include responsive-image.html path='/assets/images/profile.jpg' alt=profile_alt eager=true %}
           </div>
         </div>
 
         <!-- Text Content Container -->
         <div class="sidebar-text-content">
-          <h1 class="profile-name">{{ site.title }}</h1>
+          <p class="profile-name">{{ site.title }}</p>
           <p class="profile-bio">{{ site.description }}</p>
 
           <!-- Social Links -->
           <div class="social-links" role="navigation" aria-label="Social media links">
             {% if site.email_user and site.email_domain %}
-            <a href="#" onclick="sendEmail()" aria-label="Email contact">@Email</a>
-            <script>
-              function sendEmail() {
-                const user = '{{ site.email_user }}';
-                const domain = '{{ site.email_domain }}';
-                window.location.href = 'mailto:' + user + '@' + domain;
-              }
-            </script>
+            <a href="#email-contact" data-email-user="{{ site.email_user | escape }}" data-email-domain="{{ site.email_domain | escape }}" aria-label="Email contact">@Email</a>
+            <noscript><span id="email-contact">Email: {{ site.email_user | escape }} [at] {{ site.email_domain | replace: '.', ' [dot] ' | escape }}</span></noscript>
             {% endif %}
             {% if site.orcid_id %}
             <a href="https://orcid.org/{{ site.orcid_id }}" aria-label="ORCID profile">ORCID</a>
@@ -98,7 +82,7 @@ Personal content is copyrighted and requires permission to use
             </a>
             <a href="{{ '/projects/' | relative_url }}" class="{% if page.url contains '/projects/' %}active{% endif %}"
               {% if page.url contains '/projects/' %}aria-current="page" {% endif %}>
-              Projects
+              Research
             </a>
             <a href="{{ '/cv/' | relative_url }}" class="{% if page.url contains '/cv/' %}active{% endif %}" {% if
               page.url contains '/cv/' %}aria-current="page" {% endif %}>
@@ -116,7 +100,7 @@ Personal content is copyrighted and requires permission to use
     <!-- Main Content Container -->
     <div class="content-container">
       <!-- Main Content -->
-      <main class="main-content" id="main-content" role="main">
+      <main class="main-content" id="main-content" role="main" tabindex="-1">
         <div class="content-width">
           {{ content }}
         </div>
@@ -126,7 +110,7 @@ Personal content is copyrighted and requires permission to use
       <footer class="site-footer" role="contentinfo">
         <div class="footer-content">
           <p>
-            © {{ 'now' | date: "%Y" }} {{ site.title }}.
+            © <a href="{{ '/image-rights/' | relative_url }}" aria-label="{{ 'now' | date: '%Y' }} {{ site.title | escape }} — image rights and permissions">{{ 'now' | date: "%Y" }} {{ site.title }}</a>.
             Built with <a href="https://jekyllrb.com/">Jekyll</a>,
             hosted on <a href="https://pages.github.com/">GitHub Pages</a>
             and inspired by <a href="{{ site.credit-url }}">{{ site.credit-title }}</a>.
@@ -136,47 +120,7 @@ Personal content is copyrighted and requires permission to use
     </div>
   </div>
 
-  <script>
-    // Handle collapsible abstract items
-    document.addEventListener('DOMContentLoaded', function () {
-      const abstractToggles = document.querySelectorAll('.abstract-toggle');
-
-      abstractToggles.forEach(button => {
-        button.addEventListener('click', function (e) {
-          e.preventDefault();
-          const abstractParagraph = this.previousElementSibling;
-          const isExpanded = this.getAttribute('aria-expanded') === 'true';
-
-          abstractParagraph.classList.toggle('expanded', !isExpanded);
-          this.setAttribute('aria-expanded', !isExpanded);
-          this.textContent = isExpanded ? 'Show more' : 'Show less';
-        });
-      });
-
-      // Handle collapsible CV detail items
-      const cvDetailToggles = document.querySelectorAll('.cv-detail-toggle');
-
-      cvDetailToggles.forEach(button => {
-        const detailText = button.previousElementSibling;
-
-        // Check if text is truncated
-        const isTruncated = detailText.scrollHeight > detailText.clientHeight;
-
-        if (isTruncated) {
-          button.classList.add('visible');
-        }
-
-        button.addEventListener('click', function (e) {
-          e.preventDefault();
-          const isExpanded = this.getAttribute('aria-expanded') === 'true';
-
-          detailText.classList.toggle('expanded', !isExpanded);
-          this.setAttribute('aria-expanded', !isExpanded);
-          this.textContent = isExpanded ? 'Show more' : 'Show less';
-        });
-      });
-    });
-  </script>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 
 </body>
 

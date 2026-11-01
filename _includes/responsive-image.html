@@ -1,0 +1,35 @@
+{% assign image_asset = site.data.images | where: 'source', include.path | first %}
+{% if image_asset %}
+{% assign image_small = image_asset.variants | first %}
+{% assign image_large = image_asset.variants | last %}
+{% assign image_small_url = image_small.path | relative_url %}
+{% assign image_large_url = image_large.path | relative_url %}
+{% if image_small.version %}{% assign image_small_url = image_small_url | append: '?v=' | append: image_small.version %}{% endif %}
+{% if image_large.version %}{% assign image_large_url = image_large_url | append: '?v=' | append: image_large.version %}{% endif %}
+<img src="{{ image_small_url }}"
+  {% if image_asset.variants.size > 1 %}srcset="{{ image_small_url }} {{ image_small.width }}w, {{ image_large_url }} {{ image_large.width }}w" sizes="{{ include.sizes }}"{% endif %}
+  width="{{ image_small.width }}" height="{{ image_small.height }}" alt="{{ include.alt | escape }}"
+  {% if include.eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{% else %}
+<!-- Image unavailable: no matching entry in _data/images.json. -->
+{% endif %}
+{% assign image_rights = site.data.image_rights | where: 'source', include.path | first %}
+{% if image_rights and image_asset %}
+{% assign rights_image_url = image_small.path | absolute_url %}
+{% if image_small.version %}{% assign rights_image_url = rights_image_url | append: '?v=' | append: image_small.version %}{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "contentUrl": {{ rights_image_url | jsonify }},
+  "description": {{ image_rights.description | default: include.alt | jsonify }},
+  {% if image_rights.copyright_notice and image_rights.copyright_notice != empty %}
+  "copyrightNotice": {{ image_rights.copyright_notice | jsonify }},
+  {% endif %}
+  {% if image_rights.copyright_holder and image_rights.copyright_holder != empty %}
+  "copyrightHolder": {"@type": "Person", "name": {{ image_rights.copyright_holder | jsonify }}},
+  {% endif %}
+  "license": {{ image_rights.rights_url | jsonify }}
+}
+</script>
+{% endif %}

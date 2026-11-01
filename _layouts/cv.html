@@ -10,18 +10,19 @@ layout: default
     {% endif %}
 </header>
 
-<!-- Education Section -->
-{% if page.education and page.education.size > 0 %}
+<!-- Appointments Section -->
+{% if page.employment and page.employment.size > 0 %}
 <section class="content-section">
-    <h2 class="section-title">Education</h2>
+    <h2 class="section-title">Appointments</h2>
 
     <div class="timeline">
-        {% for item in page.education %}
+        {% for item in page.employment %}
+        {% assign item_index = forloop.index0 %}
         <div class="timeline-item">
             <div class="timeline-date">{{ item.date }}</div>
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-                <h3>{{ item.degree }}</h3>
+                <h3>{{ item.title }}</h3>
                 <div class="cv-institution">
                     {% if item.institution_url %}
                     <a href="{{ item.institution_url }}">{{ item.institution }}</a>
@@ -37,7 +38,7 @@ layout: default
                     {% if detail.label == 'Extracurricular' or detail.label == 'Curriculum' %}
                     <div class="cv-detail-item">
                         <div class="cv-detail-wrapper">
-                            <p class="cv-detail-text cv-detail-collapsed">
+                            <p class="cv-detail-text cv-detail-collapsed" id="appointment-detail-{{ item_index }}-{{ forloop.index0 }}">
                                 <strong>{{ detail.label }}:</strong>
                                 {% if detail.url %}
                                 <a href="{{ detail.url }}">{{ detail.text }}</a>
@@ -47,7 +48,7 @@ layout: default
                                 {{ detail.text }}
                                 {% endif %}
                             </p>
-                            <button class="cv-detail-toggle" aria-expanded="false">Show more</button>
+                            <button class="cv-detail-toggle" type="button" aria-expanded="false" aria-controls="appointment-detail-{{ item_index }}-{{ forloop.index0 }}" aria-label="Show more: {{ detail.label | escape }}, {{ item.title | escape }}" data-disclosure-label="{{ detail.label | escape }}, {{ item.title | escape }}" hidden>Show more</button>
                         </div>
                     </div>
                     {% else %}
@@ -73,18 +74,19 @@ layout: default
 </section>
 {% endif %}
 
-<!-- Employment Experience Section -->
-{% if page.employment and page.employment.size > 0 %}
+<!-- Education Section -->
+{% if page.education and page.education.size > 0 %}
 <section class="content-section">
-    <h2 class="section-title">Employments</h2>
+    <h2 class="section-title">Education</h2>
 
     <div class="timeline">
-        {% for item in page.employment %}
+        {% for item in page.education %}
+        {% assign item_index = forloop.index0 %}
         <div class="timeline-item">
             <div class="timeline-date">{{ item.date }}</div>
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-                <h3>{{ item.title }}</h3>
+                <h3>{{ item.degree }}</h3>
                 <div class="cv-institution">
                     {% if item.institution_url %}
                     <a href="{{ item.institution_url }}">{{ item.institution }}</a>
@@ -100,7 +102,7 @@ layout: default
                     {% if detail.label == 'Extracurricular' or detail.label == 'Curriculum' %}
                     <div class="cv-detail-item">
                         <div class="cv-detail-wrapper">
-                            <p class="cv-detail-text cv-detail-collapsed">
+                            <p class="cv-detail-text cv-detail-collapsed" id="education-detail-{{ item_index }}-{{ forloop.index0 }}">
                                 <strong>{{ detail.label }}:</strong>
                                 {% if detail.url %}
                                 <a href="{{ detail.url }}">{{ detail.text }}</a>
@@ -110,7 +112,7 @@ layout: default
                                 {{ detail.text }}
                                 {% endif %}
                             </p>
-                            <button class="cv-detail-toggle" aria-expanded="false">Show more</button>
+                            <button class="cv-detail-toggle" type="button" aria-expanded="false" aria-controls="education-detail-{{ item_index }}-{{ forloop.index0 }}" aria-label="Show more: {{ detail.label | escape }}, {{ item.degree | escape }}" data-disclosure-label="{{ detail.label | escape }}, {{ item.degree | escape }}" hidden>Show more</button>
                         </div>
                     </div>
                     {% else %}

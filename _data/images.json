@@ -1,0 +1,127 @@
+[
+  {
+    "source": "/assets/images/profile.jpg",
+    "source_width": 3021,
+    "source_height": 3782,
+    "source_bytes": 521014,
+    "variants": [
+      {
+        "path": "/assets/images/profile.jpg",
+        "width": 3021,
+        "height": 3782,
+        "bytes": 521658,
+        "version": "fd4dccbfa751"
+      }
+    ]
+  },
+  {
+    "source": "/assets/images/time-dep-learning.png",
+    "source_width": 1615,
+    "source_height": 974,
+    "source_bytes": 1999271,
+    "variants": [
+      {
+        "path": "/assets/images/time-dep-learning-400.jpg",
+        "width": 400,
+        "height": 241,
+        "bytes": 36110,
+        "version": "3a66bb982013"
+      },
+      {
+        "path": "/assets/images/time-dep-learning-800.jpg",
+        "width": 800,
+        "height": 482,
+        "bytes": 105328,
+        "version": "fb4bdbb272a8"
+      }
+    ]
+  },
+  {
+    "source": "/assets/images/fermi-learning.png",
+    "source_width": 928,
+    "source_height": 741,
+    "source_bytes": 1264916,
+    "variants": [
+      {
+        "path": "/assets/images/fermi-learning-400.jpg",
+        "width": 400,
+        "height": 319,
+        "bytes": 31822,
+        "version": "373f36bb8ee0"
+      },
+      {
+        "path": "/assets/images/fermi-learning-800.jpg",
+        "width": 800,
+        "height": 639,
+        "bytes": 125924,
+        "version": "df4937dad6d5"
+      }
+    ]
+  },
+  {
+    "source": "/assets/images/gibbs-simulation.png",
+    "source_width": 1853,
+    "source_height": 612,
+    "source_bytes": 432774,
+    "variants": [
+      {
+        "path": "/assets/images/gibbs-simulation-400.png",
+        "width": 400,
+        "height": 132,
+        "bytes": 28226,
+        "version": "9dcca7bb2497"
+      },
+      {
+        "path": "/assets/images/gibbs-simulation-800.png",
+        "width": 800,
+        "height": 264,
+        "bytes": 96823,
+        "version": "03579eed2f0a"
+      }
+    ]
+  },
+  {
+    "source": "/assets/images/my-website.png",
+    "source_width": 1426,
+    "source_height": 489,
+    "source_bytes": 79881,
+    "variants": [
+      {
+        "path": "/assets/images/my-website-400.png",
+        "width": 400,
+        "height": 137,
+        "bytes": 22583,
+        "version": "934597e863ac"
+      },
+      {
+        "path": "/assets/images/my-website-800.png",
+        "width": 800,
+        "height": 274,
+        "bytes": 60860,
+        "version": "911309e4af02"
+      }
+    ]
+  },
+  {
+    "source": "/assets/images/quntera-touqan-website.png",
+    "source_width": 1425,
+    "source_height": 487,
+    "source_bytes": 127292,
+    "variants": [
+      {
+        "path": "/assets/images/quntera-touqan-website-400.png",
+        "width": 400,
+        "height": 137,
+        "bytes": 21005,
+        "version": "360a0c15810d"
+      },
+      {
+        "path": "/assets/images/quntera-touqan-website-800.png",
+        "width": 800,
+        "height": 273,
+        "bytes": 61621,
+        "version": "37dd093db871"
+      }
+    ]
+  }
+]

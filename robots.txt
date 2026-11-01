@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 
+# Keep ordinary search and image search available. These separate controls
+# request that image files are excluded from model training and related uses.
+# These are site-operator crawl preferences, not claims of copyright ownership
+# or declarations that mandatory legal exceptions do not apply.
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Applebot-Extended
+Disallow: /assets/images/
+
+# Also opt image files out of future Common Crawl archive collections.
+User-agent: CCBot
+Disallow: /assets/images/
+
 Sitemap: https://moebustim.github.io/sitemap.xml
