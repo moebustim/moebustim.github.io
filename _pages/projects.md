@@ -4,7 +4,7 @@ title: Research
 permalink: /projects/
 math: true
 description: Research software, publications, and preprints in quantum information theory and mathematical physics.
-last_updated: November 2026
+last_updated: December 2026
 
 
 numerical_simulations:
@@ -31,6 +31,23 @@ website_projects:
 papers:
   # Sort by original submission for preprints and publication/issue date for published work.
   # Month-only issue dates use day 01 for sorting.
+  - title: "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems"
+    id: local-ground-state-stability
+    sort_date: "2026-12-03"
+    paper_type: preprint
+    year: 2026
+    authors:
+      - name: "Ángela Capel"
+      - name: "Tim Möbus"
+        highlight: true
+      - name: "Kai Schmidt-Brauns"
+    abstract: "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations. These bounds hold for decay exponent $\\alpha>2D$ in dimension $D$, at arbitrary fixed background coupling, and extend to finite-depth local unitary circuit images. If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength. Matching examples show that these exponents are optimal within this class. All bounds are uniform in volume and also apply to states whose energy is close to the perturbed ground-state energy. Neither a perturbed spectral gap nor a gapped interpolation is required. Applications include polarized long-range ferromagnets and entangled cluster ground states."
+    links:
+      - text: "arXiv:2612.06286"
+        url: "https://arxiv.org/abs/2612.06286"
+      - text: "PDF"
+        url: "https://arxiv.org/pdf/2612.06286"
+
   - title: "Dissipation-Enabled Operator-Norm Locality Bounds for Bose-Hubbard Hamiltonians"
     id: bose-hubbard-locality
     sort_date: "2026-10-01"

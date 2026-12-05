@@ -63,7 +63,14 @@ layout: default
                     <span class="badge badge--preprint">Preprint</span>
                     {% endif %}
                 </div>
-                <h3>{{ paper.title }}</h3>
+                {% assign title_url = nil %}
+                {% for link in paper.links %}
+                    {% if link.url contains 'arxiv.org/abs/' or link.text == 'mediaTUM' %}
+                        {% assign title_url = link.url %}
+                        {% break %}
+                    {% endif %}
+                {% endfor %}
+                <h3>{% if title_url %}<a href="{{ title_url | escape }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
                 <div class="paper-authors">
                     {% for author in paper.authors %}
                     {% if author.highlight %}
