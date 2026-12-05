@@ -790,6 +790,15 @@ pre code {
 }
 
 /* Research paper styles */
+.paper-title a {
+    color: inherit;
+}
+
+.paper-title a:hover,
+.paper-title a:focus-visible {
+    text-decoration: underline;
+}
+
 .paper-meta {
     display: flex;
     align-items: center;
